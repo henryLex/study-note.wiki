@@ -7,6 +7,7 @@ Welcome to the study-note wiki!
 - assume high availability is required , add as a user case.
 
 2.Think about constraints:
+
  - ask how many requests per month;
 - ask how many requests er second (they may volunteer it or make you do the math)
 -estimate reads vs. writes percentage.
@@ -16,6 +17,9 @@ Welcome to the study-note wiki!
 -how much data  read per second.
 
 3.Abstract design
+
 -layers (service ,data,caching)
+
 -rough overview of any key algorithm that drives the service;
+
 -consider bottlenecks and determine solutions;
